@@ -94,3 +94,35 @@ body.dark-theme .footer-bottom{border-color:rgba(226,211,187,.2)}
     );
   }
 }
+
+/* MOBİL HERO FOTOĞRAF BOYUTU VE KONUMU */
+@media screen and (max-width: 760px) {
+  .hero-slideshow .hero-slide {
+    inset: auto !important;
+    top: 12% !important;
+    right: -5% !important;
+    left: auto !important;
+    bottom: auto !important;
+
+    width: 85% !important;
+    height: 55% !important;
+
+    object-fit: contain !important;
+    object-position: center !important;
+    opacity: 0 !important;
+  }
+
+  .hero-slideshow .hero-slide.active {
+    opacity: 1 !important;
+  }
+
+  .hero-slideshow {
+    overflow: hidden !important;
+  }
+
+  .hero {
+    min-height: 690px !important;
+    height: calc(100svh - 64px) !important;
+  }
+}
+
