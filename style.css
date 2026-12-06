@@ -126,3 +126,15 @@ body.dark-theme .footer-bottom{border-color:rgba(226,211,187,.2)}
   }
 }
 
+/* MOBİL FOTOĞRAF SON AYARI */
+@media (max-width: 760px) {
+  .hero-slideshow .hero-slide {
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+    transform: scale(0.96) translateX(-2%) !important;
+    transition: opacity 1.2s ease, transform 1.2s ease;
+  }
+}
